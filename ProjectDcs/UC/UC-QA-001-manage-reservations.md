@@ -1,5 +1,7 @@
 # UC-QA-001: Manage Stock Reservations
 
+@BABOK Related: UC-QA-001, BR-QA-001, FR-QA-001-001, FR-QA-001-002, FR-QA-001-003
+
 ## Version
 1.0.0
 
@@ -75,3 +77,10 @@ Sales order confirmation or edit
 
 ### Related FR
 FR-QA-001-001, FR-QA-001-002, FR-QA-001-003
+
+## Relationships
+
+**Parent:** `ksf_FA_StockReservations/ProjectDcs/BR/BR-QA-001-stock-reservations.md`
+**Children:** _none_
+**Requirements covered:** FR-QA-001-001, FR-QA-001-002, FR-QA-001-003
+**Tests:** UAT-QA-001, UT-QA-001-001-001

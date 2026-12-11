@@ -74,3 +74,8 @@ None - inventory tracking is internal business logic.
 - Zero oversells on reserved items
 - Reservation lookup < 100ms
 - 100% reservation accuracy vs orders
+
+## Relationships
+
+**Use Cases:** `ksf_FA_StockReservations/ProjectDcs/UC/UC-QA-001-manage-reservations.md`
+**Tests:** UAT-QA-001, UT-QA-001-001-001

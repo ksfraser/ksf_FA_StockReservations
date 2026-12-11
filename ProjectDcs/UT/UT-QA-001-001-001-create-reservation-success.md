@@ -1,5 +1,7 @@
 # UT-QA-001-001-001: Create Reservation - Success
 
+@BABOK Related: UT-QA-001-001-001, UC-QA-001, BR-QA-001, FR-QA-001-001
+
 ## Version
 1.0.0
 
@@ -39,3 +41,9 @@ Test successful creation of a stock reservation when order is confirmed
 3. Assert reservation record exists
 4. Assert status = 'reserved'
 5. Assert reserved_qty = 10
+
+## Relationships
+
+**Parent:** `ksf_FA_StockReservations/ProjectDcs/UC/UC-QA-001-manage-reservations.md`
+**Requirements covered:** BR-QA-001, FR-QA-001-001
+**Tests:** _none_

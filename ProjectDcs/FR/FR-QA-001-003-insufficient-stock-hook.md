@@ -84,3 +84,8 @@ $data = [
 - Uses FA's `hook_invoke_all()` for broadcast
 - Other modules (SuggestedPO) listen via `stock_reservation_insufficient()` method
 - No direct module-to-module coupling
+
+## Relationships
+
+**Use Cases:** `ksf_FA_StockReservations/ProjectDcs/UC/UC-QA-001-manage-reservations.md`
+**Tests:** UAT-QA-001

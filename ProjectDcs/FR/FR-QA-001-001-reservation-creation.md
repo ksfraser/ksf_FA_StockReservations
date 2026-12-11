@@ -94,3 +94,8 @@ When a sales order is confirmed or edited, the system SHALL reserve the ordered 
 - Hook-based communication: `stock_reservation_insufficient` broadcast for other modules
 - FA adapter delegates to native `db_*` functions per architecture
 - Cart object is NEVER modified (read-only access)
+
+## Relationships
+
+**Use Cases:** `ksf_FA_StockReservations/ProjectDcs/UC/UC-QA-001-manage-reservations.md`
+**Tests:** UAT-QA-001, UT-QA-001-001-001

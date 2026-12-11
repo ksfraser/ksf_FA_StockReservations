@@ -39,3 +39,8 @@ When a sales order is cancelled or modified to reduce quantities, the system SHA
 | AC-02 | Partial release on quantity reduction | UT-QA-001-002-002 |
 | AC-03 | No release for shipped reservations | UT-QA-001-002-003 |
 | AC-04 | Available stock restored correctly | UT-QA-001-002-004 |
+
+## Relationships
+
+**Use Cases:** `ksf_FA_StockReservations/ProjectDcs/UC/UC-QA-001-manage-reservations.md`
+**Tests:** UAT-QA-001

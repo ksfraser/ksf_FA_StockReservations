@@ -1,5 +1,7 @@
 # UAT-QA-001: Stock Reservations - User Acceptance Test
 
+@BABOK Related: UAT-QA-001, UC-QA-001, BR-QA-001, FR-QA-001-001, FR-QA-001-002, FR-QA-001-003
+
 ## Version
 1.0.0
 
@@ -57,3 +59,9 @@ Approved
 | Steps | 1. Navigate to Stock > Reservations<br>2. View report |
 | Expected | All reservations displayed with item, order, qty, status |
 | PASS Criteria | Report matches actual reservations |
+
+## Relationships
+
+**Parent:** `ksf_FA_StockReservations/ProjectDcs/UC/UC-QA-001-manage-reservations.md`
+**Requirements covered:** BR-QA-001, FR-QA-001-001, FR-QA-001-002, FR-QA-001-003
+**Tests:** _none_
