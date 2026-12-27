@@ -59,7 +59,13 @@ class SalesOrderReservationHandler
         try {
             $this->reservationService->createReservationsForOrder($orderLines, (string) $orderNo, $userId);
         } catch (\Exception $e) {
-            error_log('StockReservations: Failed to create reservations - ' . $e->getMessage());
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => 'ksf_FA_StockReservations',
+                    'level' => 'error',
+                    'message' => 'StockReservations: Failed to create reservations - ' . $e->getMessage(),
+                ]);
+            }
         }
     }
 
@@ -79,7 +85,13 @@ class SalesOrderReservationHandler
         try {
             $this->reservationService->releaseOrderReservations((string) $orderNo);
         } catch (\Exception $e) {
-            error_log('StockReservations: Failed to release reservations - ' . $e->getMessage());
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => 'ksf_FA_StockReservations',
+                    'level' => 'error',
+                    'message' => 'StockReservations: Failed to release reservations - ' . $e->getMessage(),
+                ]);
+            }
         }
     }
 
@@ -179,7 +191,13 @@ class SalesOrderReservationHandler
 
         $this->createSuggestedPurchaseOrders($insufficientItems, $orderNo);
 
-        error_log('StockReservations: ' . $message);
+        if (function_exists('hook_invoke_all')) {
+            hook_invoke_all('ksf_log', [
+                'module' => 'ksf_FA_StockReservations',
+                'level' => 'error',
+                'message' => 'StockReservations: ' . $message,
+            ]);
+        }
     }
 
 <?php
@@ -244,7 +262,13 @@ class SalesOrderReservationHandler
         try {
             $this->reservationService->createReservationsForOrder($orderLines, (string) $orderNo, $userId);
         } catch (\Exception $e) {
-            error_log('StockReservations: Failed to create reservations - ' . $e->getMessage());
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => 'ksf_FA_StockReservations',
+                    'level' => 'error',
+                    'message' => 'StockReservations: Failed to create reservations - ' . $e->getMessage(),
+                ]);
+            }
         }
     }
 
@@ -264,7 +288,13 @@ class SalesOrderReservationHandler
         try {
             $this->reservationService->releaseOrderReservations((string) $orderNo);
         } catch (\Exception $e) {
-            error_log('StockReservations: Failed to release reservations - ' . $e->getMessage());
+            if (function_exists('hook_invoke_all')) {
+                hook_invoke_all('ksf_log', [
+                    'module' => 'ksf_FA_StockReservations',
+                    'level' => 'error',
+                    'message' => 'StockReservations: Failed to release reservations - ' . $e->getMessage(),
+                ]);
+            }
         }
     }
 
@@ -362,7 +392,13 @@ class SalesOrderReservationHandler
             display_warning($message);
         }
 
-        error_log('StockReservations: ' . $message);
+        if (function_exists('hook_invoke_all')) {
+            hook_invoke_all('ksf_log', [
+                'module' => 'ksf_FA_StockReservations',
+                'level' => 'error',
+                'message' => 'StockReservations: ' . $message,
+            ]);
+        }
 
         $this->broadcastInsufficientStockHook($insufficientItems, $orderNo);
     }
